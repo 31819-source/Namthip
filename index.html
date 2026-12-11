@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>หน้าแรก | น้ำทิพย์ หลักคำ - Student Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['"Noto Sans Thai"','sans-serif']}}}}</script>
+</head>
+<body class="font-sans text-slate-700 bg-gradient-to-b from-violet-50 via-white to-emerald-50 min-h-screen">
+<header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-violet-100">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-violet-700 text-lg">น้ำทิพย์ <span class="text-sky-500">Portfolio</span></a>
+    <!-- เมนูลิงก์ 5 หน้า อยู่มุมขวาบน -->
+    <nav class="hidden md:flex items-center gap-1">
+<a href="index.html" class="px-3 py-2 rounded-full text-sm font-medium transition bg-violet-200 text-violet-900 shadow-sm" aria-current="page">หน้าแรก</a>
+<a href="about.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-slate-600 hover:bg-violet-100" >ประวัติส่วนตัว</a>
+<a href="projects.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-slate-600 hover:bg-violet-100" >ผลงาน</a>
+<a href="activities.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-slate-600 hover:bg-violet-100" >กิจกรรม/เกียรติบัตร</a>
+<a href="contact.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-slate-600 hover:bg-violet-100" >ติดต่อ</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden p-2 rounded-lg hover:bg-violet-100" aria-label="เปิดเมนู">
+      <svg class="w-6 h-6 text-violet-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden px-4 pb-3 space-y-1 bg-white border-t border-violet-100">
+<a href="index.html" class="block px-4 py-3 rounded-xl text-sm font-medium bg-violet-200 text-violet-900">หน้าแรก</a>
+<a href="about.html" class="block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-violet-100">ประวัติส่วนตัว</a>
+<a href="projects.html" class="block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-violet-100">ผลงาน</a>
+<a href="activities.html" class="block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-violet-100">กิจกรรม/เกียรติบัตร</a>
+<a href="contact.html" class="block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-violet-100">ติดต่อ</a>
+  </nav>
+</header>
+<main>
+<section class="max-w-6xl mx-auto px-4 pt-12 pb-8 grid md:grid-cols-2 gap-10 items-center">
+  <div>
+    <p class="inline-block px-4 py-1 rounded-full bg-sky-100 text-sky-700 text-sm">Portfolio · TCAS รอบ Portfolio</p>
+    <h1 class="mt-4 text-4xl md:text-5xl font-bold text-violet-800 leading-tight">สวัสดีค่ะ<br>ฉัน <span class="text-sky-500">น้ำทิพย์ หลักคำ</span></h1>
+    <p class="mt-4 text-lg text-slate-600">นักเรียนชั้นมัธยมศึกษาปีที่ 6<br>โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+    <!-- เปลี่ยนคณะ/สาขาเป้าหมายตามจริง -->
+    <p class="mt-3 text-slate-600">เป้าหมาย: <span class="font-semibold text-emerald-700">คณะวนศาสตร์ สาขาสิ่งแวดล้อม</span></p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="projects.html" class="px-6 py-3 rounded-full bg-violet-500 text-white font-medium shadow hover:bg-violet-600 transition">ดูผลงานของฉัน</a>
+      <a href="contact.html" class="px-6 py-3 rounded-full bg-emerald-200 text-emerald-900 font-medium hover:bg-emerald-300 transition">ติดต่อฉัน</a>
+    </div>
+  </div>
+  <div class="flex justify-center">
+    <div class="w-72 md:w-96 rounded-[2rem] overflow-hidden shadow-xl ring-8 ring-violet-100 bg-violet-100">
+      <!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: images/profile.jpg -->
+      <img src="image/39262.jpg" alt="รูปโปรไฟล์นักเรียน" class="w-full aspect-square object-cover">
+    </div>
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-4 mt-12">
+  <div class="flex items-end justify-between mb-6">
+    <h2 class="text-2xl font-bold text-violet-800">ผลงานเด่น</h2>
+    <a href="projects.html" class="text-sm text-sky-600 hover:underline">ดูทั้งหมด →</a>
+  </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <article class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition border border-violet-100">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานของคุณ: images/p1.jpg -->
+        <img src="image/39263.jpg" alt="โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม" class="w-full aspect-video object-cover">
+        <div class="p-5">
+          <span class="text-xs px-3 py-1 rounded-full bg-emerald-100 text-emerald-800">วิชาการ</span>
+          <h3 class="mt-3 font-semibold text-slate-800">โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม</h3>
+          <a href="projects.html" class="inline-block mt-3 text-sm text-violet-600 hover:underline">ดูรายละเอียด →</a>
+        </div>
+      </article>
+      <article class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition border border-violet-100">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานของคุณ: images/p2.jpg -->
+        <img src="image/39264.jpg" alt="แอปพลิเคชันจัดการเวลาอ่านหนังสือ" class="w-full aspect-video object-cover">
+        <div class="p-5">
+          <span class="text-xs px-3 py-1 rounded-full bg-emerald-100 text-emerald-800">วิชาการ</span>
+          <h3 class="mt-3 font-semibold text-slate-800">แอปพลิเคชันจัดการเวลาอ่านหนังสือ</h3>
+          <a href="projects.html" class="inline-block mt-3 text-sm text-violet-600 hover:underline">ดูรายละเอียด →</a>
+        </div>
+      </article>
+      <article class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition border border-violet-100">
+        <!-- เปลี่ยนเป็นรูปหน้าปกผลงานของคุณ: images/p4.jpg -->
+        <img src="image/4.jpg" alt="ชุดโปสเตอร์รณรงค์ลดขยะพลาสติก" class="w-full aspect-video object-cover">
+        <div class="p-5">
+          <span class="text-xs px-3 py-1 rounded-full bg-emerald-100 text-emerald-800">สร้างสรรค์</span>
+          <h3 class="mt-3 font-semibold text-slate-800">ชุดโปสเตอร์รณรงค์ลดขยะพลาสติก</h3>
+          <a href="projects.html" class="inline-block mt-3 text-sm text-violet-600 hover:underline">ดูรายละเอียด →</a>
+        </div>
+      </article>
+  </div>
+</section>
+</main>
+<footer class="mt-16 bg-gradient-to-r from-violet-100 via-sky-100 to-emerald-100">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-slate-600">
+    <p class="font-semibold text-violet-700">น้ำทิพย์ หลักคำ</p>
+    <p>นักเรียนชั้นมัธยมศึกษาปีที่ 6 โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+    <p class="mt-2">© 2026 Student Portfolio · เพื่อประกอบการสมัคร TCAS รอบ Portfolio</p>
+  </div>
+</footer>
+
+<script>
+
+  // เมนูมือถือ + ไอคอนเมนู
+  document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+  // ถ้ารูปโหลดไม่ขึ้น ให้แสดงพื้นหลังสีพาสเทลแทนรูปแตก
+  document.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{img.style.visibility='hidden';img.parentElement.classList.add('bg-gradient-to-br','from-violet-200','to-sky-200');}));
+
+</script>
+</body>
+</html>

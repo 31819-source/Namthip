@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ติดต่อ | น้ำทิพย์ หลักคำ - Student Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['"Noto Sans Thai"','sans-serif']}}}}</script>
+</head>
+<body class="font-sans text-slate-700 bg-gradient-to-b from-violet-50 via-white to-emerald-50 min-h-screen">
+<header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-violet-100">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-violet-700 text-lg">น้ำทิพย์ <span class="text-sky-500">Portfolio</span></a>
+    <!-- เมนูลิงก์ 5 หน้า อยู่มุมขวาบน -->
+    <nav class="hidden md:flex items-center gap-1">
+<a href="index.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-slate-600 hover:bg-violet-100" >หน้าแรก</a>
+<a href="about.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-slate-600 hover:bg-violet-100" >ประวัติส่วนตัว</a>
+<a href="projects.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-slate-600 hover:bg-violet-100" >ผลงาน</a>
+<a href="activities.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-slate-600 hover:bg-violet-100" >กิจกรรม/เกียรติบัตร</a>
+<a href="contact.html" class="px-3 py-2 rounded-full text-sm font-medium transition bg-violet-200 text-violet-900 shadow-sm" aria-current="page">ติดต่อ</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden p-2 rounded-lg hover:bg-violet-100" aria-label="เปิดเมนู">
+      <svg class="w-6 h-6 text-violet-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden px-4 pb-3 space-y-1 bg-white border-t border-violet-100">
+<a href="index.html" class="block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-violet-100">หน้าแรก</a>
+<a href="about.html" class="block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-violet-100">ประวัติส่วนตัว</a>
+<a href="projects.html" class="block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-violet-100">ผลงาน</a>
+<a href="activities.html" class="block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-violet-100">กิจกรรม/เกียรติบัตร</a>
+<a href="contact.html" class="block px-4 py-3 rounded-xl text-sm font-medium bg-violet-200 text-violet-900">ติดต่อ</a>
+  </nav>
+</header>
+<main>
+<section class="max-w-6xl mx-auto px-4 pt-12">
+  <h1 class="text-3xl font-bold text-violet-800">ติดต่อฉัน</h1>
+  <p class="mt-2 text-slate-600">ยินดีให้ข้อมูลเพิ่มเติมสำหรับการพิจารณา Portfolio</p>
+  <div class="mt-8 grid md:grid-cols-2 gap-10">
+    <div class="space-y-3">
+      <!-- แก้ข้อมูลติดต่อเป็นของจริง -->
+    <a href="mailto:namtip.example@email.com" class="flex items-center gap-4 bg-white rounded-2xl p-4 border border-violet-100 hover:shadow-md transition"><span class="text-2xl">✉️</span><span><span class="block text-xs text-slate-500">อีเมล</span><span class="font-medium text-slate-800">namtip.example@email.com</span></span></a>
+    <a href="tel:0800000000" class="flex items-center gap-4 bg-white rounded-2xl p-4 border border-violet-100 hover:shadow-md transition"><span class="text-2xl">📞</span><span><span class="block text-xs text-slate-500">เบอร์โทรศัพท์</span><span class="font-medium text-slate-800">08x-xxx-xxxx</span></span></a>
+    <a href="https://line.me/ti/p/~yourlineid" class="flex items-center gap-4 bg-white rounded-2xl p-4 border border-violet-100 hover:shadow-md transition"><span class="text-2xl">💬</span><span><span class="block text-xs text-slate-500">Line ID</span><span class="font-medium text-slate-800">@namtip.lk</span></span></a>
+    <a href="https://instagram.com/" class="flex items-center gap-4 bg-white rounded-2xl p-4 border border-violet-100 hover:shadow-md transition"><span class="text-2xl">📷</span><span><span class="block text-xs text-slate-500">Instagram</span><span class="font-medium text-slate-800">@namtip.lk</span></span></a>
+      <div class="bg-white rounded-2xl p-5 border border-sky-100 text-center">
+        <p class="text-sm text-slate-500 mb-3">สแกน QR Code เพิ่มเพื่อน Line</p>
+        <!-- เปลี่ยนเป็นรูป QR Code ของคุณ: images/qrcode.png (QR ตัวอย่างสร้างจาก api.qrserver.com) -->
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/~yourlineid" alt="QR Code Line" class="w-40 aspect-square object-cover mx-auto rounded-xl">
+      </div>
+    </div>
+    <form id="contactForm" class="bg-white rounded-3xl p-6 border border-violet-100 shadow-sm space-y-4">
+      <h2 class="text-xl font-semibold text-violet-800">ส่งข้อความถึงฉัน</h2>
+      <div><label class="text-sm" for="n">ชื่อ</label><input id="n" required class="mt-1 w-full rounded-xl border border-violet-200 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-violet-300"></div>
+      <div><label class="text-sm" for="e">อีเมล</label><input id="e" type="email" required class="mt-1 w-full rounded-xl border border-violet-200 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-violet-300"></div>
+      <div><label class="text-sm" for="m">ข้อความ</label><textarea id="m" rows="5" required class="mt-1 w-full rounded-xl border border-violet-200 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-violet-300"></textarea></div>
+      <button class="w-full py-3 rounded-full bg-violet-500 text-white font-medium hover:bg-violet-600 transition">ส่งข้อความ</button>
+      <p id="ok" class="hidden text-center text-emerald-700 text-sm">ขอบคุณค่ะ ส่งข้อความเรียบร้อยแล้ว (ตัวอย่าง)</p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="mt-16 bg-gradient-to-r from-violet-100 via-sky-100 to-emerald-100">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-slate-600">
+    <p class="font-semibold text-violet-700">น้ำทิพย์ หลักคำ</p>
+    <p>นักเรียนชั้นมัธยมศึกษาปีที่ 6 โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+    <p class="mt-2">© 2026 Student Portfolio · เพื่อประกอบการสมัคร TCAS รอบ Portfolio</p>
+  </div>
+</footer>
+
+<script>
+
+  // เมนูมือถือ + ไอคอนเมนู
+  document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+  // ถ้ารูปโหลดไม่ขึ้น ให้แสดงพื้นหลังสีพาสเทลแทนรูปแตก
+  document.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{img.style.visibility='hidden';img.parentElement.classList.add('bg-gradient-to-br','from-violet-200','to-sky-200');}));
+
+  // ฟอร์มตัวอย่าง: ยังไม่ส่งข้อมูลจริง หากต้องการใช้งานจริงให้เชื่อมกับ Formspree / Google Forms
+  document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').classList.remove('hidden');e.target.reset();});
+
+</script>
+</body>
+</html>

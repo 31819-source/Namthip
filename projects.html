@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ผลงาน | น้ำทิพย์ หลักคำ - Student Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['"Noto Sans Thai"','sans-serif']}}}}</script>
+</head>
+<body class="font-sans text-slate-700 bg-gradient-to-b from-violet-50 via-white to-emerald-50 min-h-screen">
+<header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-violet-100">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-violet-700 text-lg">น้ำทิพย์ <span class="text-sky-500">Portfolio</span></a>
+    <!-- เมนูลิงก์ 5 หน้า อยู่มุมขวาบน -->
+    <nav class="hidden md:flex items-center gap-1">
+<a href="index.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-slate-600 hover:bg-violet-100" >หน้าแรก</a>
+<a href="about.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-slate-600 hover:bg-violet-100" >ประวัติส่วนตัว</a>
+<a href="projects.html" class="px-3 py-2 rounded-full text-sm font-medium transition bg-violet-200 text-violet-900 shadow-sm" aria-current="page">ผลงาน</a>
+<a href="activities.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-slate-600 hover:bg-violet-100" >กิจกรรม/เกียรติบัตร</a>
+<a href="contact.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-slate-600 hover:bg-violet-100" >ติดต่อ</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden p-2 rounded-lg hover:bg-violet-100" aria-label="เปิดเมนู">
+      <svg class="w-6 h-6 text-violet-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden px-4 pb-3 space-y-1 bg-white border-t border-violet-100">
+<a href="index.html" class="block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-violet-100">หน้าแรก</a>
+<a href="about.html" class="block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-violet-100">ประวัติส่วนตัว</a>
+<a href="projects.html" class="block px-4 py-3 rounded-xl text-sm font-medium bg-violet-200 text-violet-900">ผลงาน</a>
+<a href="activities.html" class="block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-violet-100">กิจกรรม/เกียรติบัตร</a>
+<a href="contact.html" class="block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-violet-100">ติดต่อ</a>
+  </nav>
+</header>
+<main>
+<section class="max-w-6xl mx-auto px-4 pt-12">
+  <h1 class="text-3xl font-bold text-violet-800">ผลงานและโครงงาน</h1>
+  <p class="mt-2 text-slate-600">รวมผลงานวิชาการและผลงานสร้างสรรค์ที่ภูมิใจนำเสนอ</p>
+  <div class="mt-6 flex flex-wrap gap-2" id="filters">
+    <button data-filter="ทั้งหมด" class="filter-btn px-5 py-2 rounded-full text-sm bg-violet-500 text-white">ทั้งหมด</button>
+    <button data-filter="วิชาการ" class="filter-btn px-5 py-2 rounded-full text-sm bg-violet-100 text-violet-800">วิชาการ</button>
+    <button data-filter="สร้างสรรค์" class="filter-btn px-5 py-2 rounded-full text-sm bg-violet-100 text-violet-800">กิจกรรม/สร้างสรรค์</button>
+  </div>
+  <div id="grid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <article class="project-card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition border border-violet-100" data-category="วิชาการ">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานของคุณ: images/p1.jpg -->
+      <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม" class="w-full aspect-video object-cover">
+      <div class="p-5">
+        <span class="text-xs px-3 py-1 rounded-full bg-violet-100 text-violet-800">วิชาการ</span>
+        <h3 class="mt-3 font-semibold text-slate-800">โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม</h3>
+        <button data-id="p1" class="open-modal mt-4 px-4 py-2 rounded-full bg-sky-100 text-sky-800 text-sm hover:bg-sky-200 transition">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="project-card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition border border-violet-100" data-category="วิชาการ">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานของคุณ: images/p2.jpg -->
+      <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="แอปพลิเคชันจัดการเวลาอ่านหนังสือ" class="w-full aspect-video object-cover">
+      <div class="p-5">
+        <span class="text-xs px-3 py-1 rounded-full bg-violet-100 text-violet-800">วิชาการ</span>
+        <h3 class="mt-3 font-semibold text-slate-800">แอปพลิเคชันจัดการเวลาอ่านหนังสือ</h3>
+        <button data-id="p2" class="open-modal mt-4 px-4 py-2 rounded-full bg-sky-100 text-sky-800 text-sm hover:bg-sky-200 transition">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="project-card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition border border-violet-100" data-category="วิชาการ">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานของคุณ: images/p3.jpg -->
+      <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="วิเคราะห์ข้อมูลคุณภาพอากาศ PM2.5 ในกรุงเทพฯ" class="w-full aspect-video object-cover">
+      <div class="p-5">
+        <span class="text-xs px-3 py-1 rounded-full bg-violet-100 text-violet-800">วิชาการ</span>
+        <h3 class="mt-3 font-semibold text-slate-800">วิเคราะห์ข้อมูลคุณภาพอากาศ PM2.5 ในกรุงเทพฯ</h3>
+        <button data-id="p3" class="open-modal mt-4 px-4 py-2 rounded-full bg-sky-100 text-sky-800 text-sm hover:bg-sky-200 transition">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="project-card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition border border-violet-100" data-category="สร้างสรรค์">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานของคุณ: images/p4.jpg -->
+      <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80" alt="ชุดโปสเตอร์รณรงค์ลดขยะพลาสติก" class="w-full aspect-video object-cover">
+      <div class="p-5">
+        <span class="text-xs px-3 py-1 rounded-full bg-emerald-100 text-emerald-800">สร้างสรรค์</span>
+        <h3 class="mt-3 font-semibold text-slate-800">ชุดโปสเตอร์รณรงค์ลดขยะพลาสติก</h3>
+        <button data-id="p4" class="open-modal mt-4 px-4 py-2 rounded-full bg-sky-100 text-sky-800 text-sm hover:bg-sky-200 transition">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="project-card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition border border-violet-100" data-category="สร้างสรรค์">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานของคุณ: images/p5.jpg -->
+      <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=80" alt="โครงการจิตอาสาพัฒนาห้องสมุดชุมชน" class="w-full aspect-video object-cover">
+      <div class="p-5">
+        <span class="text-xs px-3 py-1 rounded-full bg-emerald-100 text-emerald-800">สร้างสรรค์</span>
+        <h3 class="mt-3 font-semibold text-slate-800">โครงการจิตอาสาพัฒนาห้องสมุดชุมชน</h3>
+        <button data-id="p5" class="open-modal mt-4 px-4 py-2 rounded-full bg-sky-100 text-sky-800 text-sm hover:bg-sky-200 transition">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="project-card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition border border-violet-100" data-category="สร้างสรรค์">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานของคุณ: images/p6.jpg -->
+      <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" alt="บทความและเรื่องสั้นประกวดเขียนเรียงความ" class="w-full aspect-video object-cover">
+      <div class="p-5">
+        <span class="text-xs px-3 py-1 rounded-full bg-emerald-100 text-emerald-800">สร้างสรรค์</span>
+        <h3 class="mt-3 font-semibold text-slate-800">บทความและเรื่องสั้นประกวดเขียนเรียงความ</h3>
+        <button data-id="p6" class="open-modal mt-4 px-4 py-2 rounded-full bg-sky-100 text-sky-800 text-sm hover:bg-sky-200 transition">ดูรายละเอียด</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<div id="modal" class="hidden fixed inset-0 z-50 bg-slate-900/70 flex items-center justify-center p-4">
+  <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto relative">
+    <button id="mClose" class="absolute top-3 right-4 text-3xl text-white drop-shadow" aria-label="ปิด">&times;</button>
+    <img id="mImg" src="" alt="" class="w-full aspect-video object-cover">
+    <div class="p-6">
+      <span id="mCat" class="text-xs px-3 py-1 rounded-full bg-violet-100 text-violet-800"></span>
+      <h2 id="mTitle" class="mt-3 text-2xl font-bold text-violet-800"></h2>
+      <p id="mDesc" class="mt-3 leading-relaxed"></p>
+      <div id="mTags" class="mt-4 flex flex-wrap gap-2"></div>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="mt-16 bg-gradient-to-r from-violet-100 via-sky-100 to-emerald-100">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-slate-600">
+    <p class="font-semibold text-violet-700">น้ำทิพย์ หลักคำ</p>
+    <p>นักเรียนชั้นมัธยมศึกษาปีที่ 6 โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+    <p class="mt-2">© 2026 Student Portfolio · เพื่อประกอบการสมัคร TCAS รอบ Portfolio</p>
+  </div>
+</footer>
+
+<script>
+
+  // เมนูมือถือ + ไอคอนเมนู
+  document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+  // ถ้ารูปโหลดไม่ขึ้น ให้แสดงพื้นหลังสีพาสเทลแทนรูปแตก
+  document.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{img.style.visibility='hidden';img.parentElement.classList.add('bg-gradient-to-br','from-violet-200','to-sky-200');}));
+
+  const DATA = {"p1": {"t": "โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม", "img": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1400&q=80", "d": "ศึกษาการสกัดสารจากเปลือกส้มเพื่อผลิตน้ำยาล้างจานที่ย่อยสลายได้ทางชีวภาพ ทดลองเปรียบเทียบประสิทธิภาพการขจัดคราบมัน 3 สูตร และประเมินความพึงพอใจจากผู้ใช้ 30 คน", "tags": ["วิทยาศาสตร์", "โครงงาน", "สิ่งแวดล้อม"], "cat": "วิชาการ"}, "p2": {"t": "แอปพลิเคชันจัดการเวลาอ่านหนังสือ", "img": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1400&q=80", "d": "พัฒนาเว็บแอปช่วยวางตารางอ่านหนังสือด้วย HTML, CSS และ JavaScript มีระบบแจ้งเตือนและสรุปเวลาที่ใช้ต่อวิชา ได้รับรางวัลชมเชยในงานนำเสนอโครงงานของโรงเรียน", "tags": ["โปรแกรมมิ่ง", "Web", "JavaScript"], "cat": "วิชาการ"}, "p3": {"t": "วิเคราะห์ข้อมูลคุณภาพอากาศ PM2.5 ในกรุงเทพฯ", "img": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1400&q=80", "d": "รวบรวมข้อมูลเปิดย้อนหลัง 1 ปี วิเคราะห์แนวโน้มรายเดือนด้วยสเปรดชีตและกราฟ พร้อมเสนอแนวทางลดฝุ่นในโรงเรียน", "tags": ["ข้อมูล", "สถิติ", "PM2.5"], "cat": "วิชาการ"}, "p4": {"t": "ชุดโปสเตอร์รณรงค์ลดขยะพลาสติก", "img": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1400&q=80", "d": "ออกแบบโปสเตอร์ชุด 4 ภาพ ใช้สีพาสเทลและตัวอักษรอ่านง่าย เผยแพร่ในโรงเรียนและโซเชียลมีเดีย ได้รับการตอบรับจากเพื่อนนักเรียนกว่า 500 คน", "tags": ["ออกแบบ", "กราฟิก", "รณรงค์"], "cat": "สร้างสรรค์"}, "p5": {"t": "โครงการจิตอาสาพัฒนาห้องสมุดชุมชน", "img": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1400&q=80", "d": "เป็นหัวหน้าทีมจัดหมวดหมู่หนังสือและซ่อมแซมหนังสือชำรุดให้ห้องสมุดชุมชนใกล้โรงเรียน ร่วมกับเพื่อน 15 คน ใช้เวลา 3 วัน", "tags": ["จิตอาสา", "ภาวะผู้นำ", "ชุมชน"], "cat": "สร้างสรรค์"}, "p6": {"t": "บทความและเรื่องสั้นประกวดเขียนเรียงความ", "img": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1400&q=80", "d": "เขียนเรียงความหัวข้อ \\u201cอนาคตที่ฉันออกแบบได้\\u201d ผ่านเข้ารอบระดับเขต แสดงความคิดสร้างสรรค์และทักษะการสื่อสารด้วยภาษาไทย", "tags": ["การเขียน", "ภาษาไทย", "ประกวด"], "cat": "สร้างสรรค์"}};
+  // กรองหมวดหมู่
+  document.querySelectorAll('.filter-btn').forEach(b=>b.addEventListener('click',()=>{
+    const f=b.dataset.filter;
+    document.querySelectorAll('.filter-btn').forEach(x=>{x.classList.remove('bg-violet-500','text-white');x.classList.add('bg-violet-100','text-violet-800');});
+    b.classList.add('bg-violet-500','text-white');b.classList.remove('bg-violet-100','text-violet-800');
+    document.querySelectorAll('.project-card').forEach(c=>c.classList.toggle('hidden',f!=='ทั้งหมด'&&c.dataset.category!==f));
+  }));
+  // Modal
+  const modal=document.getElementById('modal');
+  document.querySelectorAll('.open-modal').forEach(b=>b.addEventListener('click',()=>{
+    const d=DATA[b.dataset.id];
+    document.getElementById('mImg').src=d.img;document.getElementById('mImg').alt=d.t;
+    document.getElementById('mTitle').textContent=d.t;document.getElementById('mDesc').textContent=d.d;
+    document.getElementById('mCat').textContent=d.cat;
+    document.getElementById('mTags').innerHTML=d.tags.map(t=>'<span class="text-xs px-3 py-1 rounded-full bg-sky-100 text-sky-800">#'+t+'</span>').join('');
+    modal.classList.remove('hidden');
+  }));
+  const closeM=()=>modal.classList.add('hidden');
+  document.getElementById('mClose').addEventListener('click',closeM);
+  modal.addEventListener('click',e=>{if(e.target===modal)closeM();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM();});
+
+</script>
+</body>
+</html>
